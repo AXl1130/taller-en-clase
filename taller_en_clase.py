@@ -16,8 +16,8 @@ class Articulo:
         """
         self.nombre     = nombre
         self.precio     = precio
-        self.marca      = marca       # opcional
-        self.disponible = disponible  # opcional
+        self.marca      = marca       
+        self.disponible = disponible  
 
     def __str__(self):
         estado = "Disponible" if self.disponible else "Agotado"
@@ -49,10 +49,10 @@ class Electronico(Articulo):
     def __init__(self, nombre: str, precio: float, marca: str = "Genérica",
                  disponible: bool = True, garantia_meses: int = 12, voltaje: int = 110):
         super().__init__(nombre, precio, marca, disponible)
-        self.garantia_meses = garantia_meses  # atributo propio
-        self.voltaje        = voltaje         # atributo propio
+        self.garantia_meses = garantia_meses 
+        self.voltaje        = voltaje        
 
-    # Sobreescritura de __str__
+
     def __str__(self):
         estado = "Disponible" if self.disponible else "Agotado"
         return (f"[Electronico] : {self.nombre}\n"
@@ -73,6 +73,6 @@ print("=== Electrónicos ===")
 print(e1); print()
 print(e2); print()
 
-# Verificar herencia
+
 print(f"¿e1 es instancia de Electronico? {isinstance(e1, Electronico)}")
 print(f"¿e1 es instancia de Articulo?    {isinstance(e1, Articulo)}")
